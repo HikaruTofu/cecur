@@ -1,0 +1,45 @@
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
+
+# Environment files
+.env
+.env.backup
+.env.production
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+storage/logs/*.log
+
+# Compiled assets
+/public/css
+/public/js
+/public/mix-manifest.json
+/public/hot
+
+# Database backups and SQL files
+*.sql
+backup_v1/
+v2-redesign/
